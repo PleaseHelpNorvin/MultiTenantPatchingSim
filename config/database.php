@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Str;
 
+
 return [
 
     /*
@@ -29,7 +30,15 @@ return [
     |
     */
 
+
     'connections' => [
+  
+        'tenant' => [
+            'driver' => 'sqlite',
+            'database' => database_path('tenants/debug.sqlite'),
+            'prefix' => '',
+            'foreign_key_constraints' => true,
+        ],
 
         'sqlite' => [
             'driver' => 'sqlite',
